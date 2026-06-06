@@ -1,0 +1,124 @@
+.container {
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #dfdfdf;
+  overflow: hidden;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  color: #3d3d3d;
+  padding: 18px 24px;
+  border-bottom: 1px solid #dfdfdf;
+  margin: 0;
+}
+
+/* ─── 날짜 아코디언 헤더 ────────────────────── */
+.dayList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dayItem {
+  border-bottom: 1px solid #dfdfdf;
+}
+
+.dayItem:last-child {
+  border-bottom: none;
+}
+
+.dayHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 16px 24px;
+  font-family: 'Pretendard', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #3d3d3d;
+}
+
+.dayHeader:hover .dayLabel {
+  color: #ff0045;
+}
+
+.dayLabel {
+  transition: color 0.15s;
+}
+
+.chevron {
+  transition: transform 0.22s ease;
+  display: inline-block;
+}
+
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+/* ─── 시간별 예보 아이템 ─────────────────────── */
+.itemList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.forecastItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 24px;
+  border-top: 1px solid #dfdfdf;
+}
+
+/* 아이콘 원 */
+.iconSmall {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  background: #ffd2cc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* 시간 레이블 */
+.timeLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #3d3d3d;
+  min-width: 80px;
+}
+
+/* description(위) + 온도(아래) 묶음 — 우측 정렬 */
+.tempGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  gap: 2px;
+}
+
+/* description: 작은 회색 텍스트, 온도 위 */
+.itemDesc {
+  font-size: 11px;
+  font-weight: 400;
+  color: #8b8b8b;
+}
+
+/* 온도: 굵은 텍스트, description 아래 */
+.itemTemp {
+  font-size: 15px;
+  font-weight: 700;
+  color: #3d3d3d;
+  white-space: nowrap;
+}

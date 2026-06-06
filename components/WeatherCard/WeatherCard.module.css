@@ -1,0 +1,113 @@
+/* ─── 카드 전체 (SVG 기준: 1200×140, 상하 패딩 30px) ─── */
+.card {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 30px;
+  margin-bottom: 16px;
+  border: 1px solid #dfdfdf;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* ─── 왼쪽: 아이콘 + [날짜 / 도시명] ───────────── */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* 아이콘 원: SVG 기준 80×80 */
+.iconCircle {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  background: #ffd2cc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.iconCircle img {
+  width: 64px;
+  height: 64px;
+}
+
+/* 날짜(위) / 도시명(아래) — 온도와 동일하게 살짝 아래로 */
+.meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin-top: 8px;
+}
+
+/* 날짜: Figma 160×26 → font 20px, line-height 26px, #555555 */
+.datetime {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+  color: #555555;
+}
+
+/* 도시명: Figma 271×40 → font 32px, line-height 40px, #3D3D3D */
+.cityName {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #3d3d3d;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.country {
+  font-weight: 700;
+  color: #3d3d3d;
+}
+
+/* 인구수: 작은 회색 텍스트 */
+.cityId {
+  font-size: 14px;
+  font-weight: 400;
+  color: #8b8b8b;
+  margin-left: 6px;
+}
+
+/* ─── 오른쪽: 온도(위) + 부가정보(아래) ───────── */
+.right {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  align-self: stretch;
+  text-align: right;
+  gap: 8px;
+}
+
+/* 온도: SVG 기준 약 36px, #3D3D3D — 디자인에 맞춰 살짝 아래로 */
+.temp {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #3d3d3d;
+  margin: 8px 0 0;
+  white-space: nowrap;
+}
+
+/* Feels like·설명·풍속·습도: 작은 회색 텍스트 */
+.subInfo {
+  font-size: 13px;
+  color: #8b8b8b;
+  font-weight: 400;
+  white-space: nowrap;
+}

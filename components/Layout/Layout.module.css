@@ -1,0 +1,33 @@
+.wrapper {
+  min-height: 100vh;
+  background-color: #faf7f5;
+  display: flex;
+  justify-content: center;
+}
+
+/* 1280px 이상: 가운데 고정 너비 */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* 800px ~ 1280px: 100% width */
+@media (max-width: 1280px) {
+  .container {
+    max-width: 100%;
+    padding: 0 24px;
+  }
+}
+
+/* 800px 미만: 최소 너비 고정, 스크롤 */
+@media (max-width: 800px) {
+  .wrapper {
+    justify-content: flex-start;
+  }
+  .container {
+    min-width: 800px;
+    padding: 0 16px;
+  }
+}
